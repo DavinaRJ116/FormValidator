@@ -76,7 +76,7 @@ button[type="submit"]:hover {
     background-color: #218838;
 }
 
-/* Password container with visible Show/Hide button */
+
 .password-container {
     display: flex;
     align-items: center;
@@ -84,12 +84,12 @@ button[type="submit"]:hover {
 
 .password-container input {
     flex: 1;
-    padding-right: 60px; /* space for button */
+    padding-right: 60px;
 }
 
 .password-container button {
     padding: 8px 12px;
-    margin-left: -55px; /* position over input */
+    margin-left: -55px; 
     cursor: pointer;
     background-color: #007bff;
     color: white;
